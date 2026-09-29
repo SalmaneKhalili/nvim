@@ -6,13 +6,13 @@
 Custom <a href="https://neovim.io/">Neovim</a> config using <a href="https://github.com/NvChad/NvChad">NvChad</a> as a base.
 </div>
 <p></p>
-    	<a href="https://github.com/<your-username>/nvim/edit/main/README.md#features">Features</a>
+    	<a href="https://github.com/SalmaneKhalili/nvim/edit/main/README.md#features">Features</a>
   <span> • </span>
-       	<a href="https://github.com/<your-username>/nvim/edit/main/README.md#screenshots">Screenshots</a>
+       	<a href="https://github.com/SalmaneKhalili/nvim/edit/main/README.md#screenshots">Screenshots</a>
   <span> • </span>
-	<a href="https://github.com/<your-username>/nvim/edit/main/README.md#install">Install</a>
+	<a href="https://github.com/SalmaneKhalili/nvim/edit/main/README.md#install">Install</a>
   <span> • </span>
-        <a href="https://nvchad.com/config/Walkthrough">Docs</a>
+        <a href="https://nvchad.com/docs/config/walkthrough">Docs</a>
   <p></p>
 </div>
 
