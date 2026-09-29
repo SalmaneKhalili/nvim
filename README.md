@@ -1,5 +1,5 @@
 <div align="center">
-	  <img src="https://raw.githubusercontent.com/neovim/neovim.github.io/master/logos/neovim-logo-300x87.png" alt="Neovim">
+	  <img src="https://github.com/neovim/neovim/blob/master/runtime/nvim.png" alt="Neovim">
 </div>
 <div align="center">
 <div>
