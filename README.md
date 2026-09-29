@@ -25,9 +25,10 @@ Custom <a href="https://neovim.io/">Neovim</a> config using <a href="https://git
 * [**NvChad UI**](https://github.com/NvChad/ui): disabled conflicting ``nvzone/menu`` plugin.
 
 ### Screenshots
-![screenshot](https://placehold.co/3840x2160?text=Screenshot+1)
-![screenshot](https://placehold.co/3840x2160?text=Screenshot+2)
-![screenshot](https://placehold.co/3840x2160?text=Screenshot+3)
+<img width="1920" height="1080" alt="screenshot_2026-09-29-2313" src="https://github.com/user-attachments/assets/5ca19bea-a7ee-4478-8784-86b2d68bbc31" />
+<img width="1920" height="1080" alt="screenshot_2026-09-29-2308" src="https://github.com/user-attachments/assets/eb860c07-ea35-4774-ad23-2d08277e33a7" />
+<img width="1920" height="1080" alt="screenshot_2026-09-29-2305" src="https://github.com/user-attachments/assets/248a9d92-ec38-450a-b3ac-69499c27f720" />
+
 
 ### Install
 Remove or backup ``~/.local/share/nvim``. This folder contains swap for open files, the [ShaDa](https://neovim.io/doc/user/starting.html#shada) (Shared Data) file, and the site directory for plugins from previous configurations.
