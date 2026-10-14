@@ -14,6 +14,9 @@ local options = {
     -- they rewrite each other on every save. c_formatter_42 satisfies
     -- norminette directly; clang-format cannot (it won't add return parens).
     c = { "c_formatter_42" },
+    -- Neovim reports .h files as cpp, but 42norm treats them as C.
+    -- Mirror the C formatter here so headers are formatted on save too.
+    cpp = { "c_formatter_42" },
     -- Go: gofumpt formats, golines wraps long lines.
     -- goimports-reviser is deliberately NOT here: it needs a go.mod to infer
     -- the project name and exits 1 outside a module, which aborts the whole

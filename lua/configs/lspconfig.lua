@@ -10,7 +10,23 @@ require("nvchad.configs.lspconfig").defaults()
 --   Java   -> jdtls
 --   Lua    -> lua_ls
 local servers = { "lua_ls", "pyright", "clangd", "gopls", "jdtls" }
-vim.lsp.enable(servers)
+
+-- Only enable servers whose executable is actually available, so opening a
+-- buffer of the corresponding filetype never blocks on a failed spawn.
+local executables = {
+  lua_ls = "lua-language-server",
+  pyright = "pyright",
+  clangd = "clangd",
+  gopls = "gopls",
+  jdtls = "jdtls",
+}
+local enabled = {}
+for _, server in ipairs(servers) do
+  if vim.fn.executable(executables[server]) == 1 then
+    table.insert(enabled, server)
+  end
+end
+vim.lsp.enable(enabled)
 
 -- `ts_ls` used to be in this list and has been removed: it was never used.
 --
