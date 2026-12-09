@@ -67,16 +67,28 @@ mv ~/.local/share/nvim ~/.local/share/nvim.bak 2>/dev/null
 mv ~/.local/state/nvim ~/.local/state/nvim.bak 2>/dev/null
 
 git clone git@github.com:SalmaneKhalili/nvim.git ~/.config/nvim
-nvim
 ```
 
-Wait for lazy.nvim to finish installing plugins, then install the Mason packages:
+Then pick one of the two paths below.
+
+#### Quick install (recommended)
+
+```sh
+cd ~/.config/nvim
+./scripts/install.sh            # add --dry-run to preview
+```
+
+The script installs `c_formatter_42`, the lazy.nvim plugins, the Mason packages from `lua/chadrc.lua` (`M.mason.pkgs`), and the tree-sitter parsers used by this config. Open nvim when it finishes.
+
+#### Manual install
+
+Start nvim and wait for lazy.nvim to finish installing plugins, then install the Mason packages:
 
 ```
 :MasonInstallAll
 ```
 
-This installs the language servers and formatters listed in `lua/chadrc.lua` (`M.mason.pkgs`). The C formatter is **not** in the Mason registry, so install it separately:
+The C formatter is **not** in the Mason registry, so install it separately:
 
 ```sh
 python3 -m pip install --user c_formatter_42
