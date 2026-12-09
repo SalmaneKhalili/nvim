@@ -15,6 +15,26 @@ M.base46 = {
   -- },
 }
 
+-- Packages installed by :MasonInstallAll. NvChad only discovers conform
+-- formatters on its own (via `nvchad.mason.get_pkgs`), not the servers enabled
+-- in lua/configs/lspconfig.lua, so list both here.
+M.mason = {
+  pkgs = {
+    -- language servers (keep in sync with lua/configs/lspconfig.lua)
+    "clangd",
+    "gopls",
+    "jdtls",
+    "lua-language-server",
+    "pyright",
+    -- formatters (keep in sync with lua/configs/conform.lua)
+    "stylua",
+    "isort",
+    "black",
+    "gofumpt",
+    "golines",
+  },
+}
+
 -- M.nvdash = { load_on_startup = true }
 -- M.ui = {
 --       tabufline = {
